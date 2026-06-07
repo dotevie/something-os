@@ -26,4 +26,4 @@ dnf5 -y remove gnome-shell
 #### Example for enabling a System Unit File
 
 # systemctl enable podman.socket
-systemctl add-wants niri.service dms
+#systemctl add-wants niri.service dms
